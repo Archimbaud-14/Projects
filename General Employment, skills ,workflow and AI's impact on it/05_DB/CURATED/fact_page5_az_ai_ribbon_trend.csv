@@ -1,0 +1,173 @@
+isco_label;year_key;Jobs_at_Risk_Thousands;employment_thousands
+Armed Forces;2010;0,0;6,6
+Armed Forces;2011;0,0;4,4
+Armed Forces;2012;0,1;8,9
+Armed Forces;2013;0,1;9,0
+Armed Forces;2014;0,0;6,9
+Unclassified;2010;0,0;0,0
+Management;2010;34,7;56,1
+Management;2011;37,8;61,2
+Management;2012;33,0;53,3
+Management;2013;36,3;58,8
+Management;2014;35,6;57,5
+Specialized Professionals;2010;314,6;526,1
+Specialized Professionals;2011;334,9;560,0
+Specialized Professionals;2012;332,3;555,7
+Specialized Professionals;2013;343,4;574,2
+Specialized Professionals;2014;350,4;586,0
+Tech & Associate;2010;83,4;466,4
+Tech & Associate;2011;75,1;420,0
+Tech & Associate;2012;73,9;413,4
+Tech & Associate;2013;76,0;425,0
+Tech & Associate;2014;77,8;435,0
+Clerical & Admin;2010;83,7;199,4
+Clerical & Admin;2011;106,6;253,8
+Clerical & Admin;2012;91,5;217,8
+Clerical & Admin;2013;94,9;226,1
+Clerical & Admin;2014;94,9;226,0
+Service & Sales;2010;140,4;609,1
+Service & Sales;2011;114,0;494,4
+Service & Sales;2012;124,0;537,9
+Service & Sales;2013;128,2;556,1
+Service & Sales;2014;129,8;562,9
+Agriculture & Fishery;2010;788,8;1355,7
+Agriculture & Fishery;2011;753,6;1295,1
+Agriculture & Fishery;2012;770,8;1324,7
+Agriculture & Fishery;2013;784,0;1347,3
+Agriculture & Fishery;2014;797,1;1369,8
+Craft & Trades;2010;176,7;301,4
+Craft & Trades;2011;187,3;319,4
+Craft & Trades;2012;179,9;306,7
+Craft & Trades;2013;180,3;307,4
+Craft & Trades;2014;187,6;319,9
+Machine Operators;2010;190,7;301,9
+Machine Operators;2011;185,1;293,1
+Machine Operators;2012;205,0;324,5
+Machine Operators;2013;199,9;316,5
+Machine Operators;2014;202,3;320,4
+Elementary / Manual;2010;416,4;506,7
+Elementary / Manual;2011;553,7;673,8
+Elementary / Manual;2012;577,2;702,4
+Elementary / Manual;2013;575,9;700,8
+Elementary / Manual;2014;590,5;718,5
+Armed Forces;2015;0,1;7,0
+Armed Forces;2016;0,1;7,0
+Armed Forces;2017;0,1;7,1
+Armed Forces;2018;0,1;7,2
+Armed Forces;2019;0,1;7,3
+Armed Forces;2020;0,1;7,4
+Armed Forces;2021;0,1;7,4
+Armed Forces;2022;0,1;7,5
+Armed Forces;2023;0,1;7,6
+Armed Forces;2024;0,1;7,7
+Armed Forces;2025;0,1;7,8
+Unclassified;2015;0,0;0,0
+Unclassified;2016;0,0;0,0
+Unclassified;2017;0,0;0,0
+Unclassified;2018;0,0;0,0
+Unclassified;2019;0,0;0,0
+Unclassified;2020;0,0;0,0
+Unclassified;2021;0,0;0,0
+Unclassified;2022;0,0;0,0
+Unclassified;2023;0,0;0,0
+Unclassified;2024;0,0;0,0
+Unclassified;2025;0,0;0,0
+Management;2015;36,8;59,5
+Management;2016;38,1;61,7
+Management;2017;39,5;63,9
+Management;2018;40,8;66,1
+Management;2019;42,2;68,4
+Management;2020;43,7;70,7
+Management;2021;45,3;73,3
+Management;2022;46,9;75,8
+Management;2023;48,5;78,5
+Management;2024;50,2;81,2
+Management;2025;52,0;84,1
+Specialized Professionals;2015;364,2;609,0
+Specialized Professionals;2016;378,6;633,0
+Specialized Professionals;2017;393,8;658,5
+Specialized Professionals;2018;408,8;683,6
+Specialized Professionals;2019;424,9;710,4
+Specialized Professionals;2020;442,7;740,2
+Specialized Professionals;2021;459,9;768,9
+Specialized Professionals;2022;478,8;800,6
+Specialized Professionals;2023;497,8;832,3
+Specialized Professionals;2024;517,7;865,6
+Specialized Professionals;2025;538,6;900,5
+Tech & Associate;2015;79,8;446,2
+Tech & Associate;2016;81,7;457,1
+Tech & Associate;2017;83,7;468,0
+Tech & Associate;2018;85,9;480,2
+Tech & Associate;2019;88,0;492,2
+Tech & Associate;2020;90,0;503,6
+Tech & Associate;2021;92,2;515,4
+Tech & Associate;2022;94,6;529,1
+Tech & Associate;2023;96,8;541,4
+Tech & Associate;2024;99,1;554,1
+Tech & Associate;2025;101,6;568,3
+Clerical & Admin;2015;93,9;223,5
+Clerical & Admin;2016;92,9;221,1
+Clerical & Admin;2017;92,0;219,2
+Clerical & Admin;2018;91,0;216,8
+Clerical & Admin;2019;90,3;214,9
+Clerical & Admin;2020;89,2;212,4
+Clerical & Admin;2021;88,1;209,9
+Clerical & Admin;2022;87,3;208,0
+Clerical & Admin;2023;86,6;206,3
+Clerical & Admin;2024;85,8;204,4
+Clerical & Admin;2025;85,0;202,3
+Service & Sales;2015;133,9;580,8
+Service & Sales;2016;137,9;598,0
+Service & Sales;2017;141,8;615,2
+Service & Sales;2018;146,0;633,4
+Service & Sales;2019;150,2;651,6
+Service & Sales;2020;154,7;671,2
+Service & Sales;2021;159,2;690,4
+Service & Sales;2022;164,0;711,4
+Service & Sales;2023;168,9;732,6
+Service & Sales;2024;174,1;755,2
+Service & Sales;2025;179,0;776,5
+Agriculture & Fishery;2015;785,6;1350,2
+Agriculture & Fishery;2016;775,2;1332,2
+Agriculture & Fishery;2017;764,2;1313,3
+Agriculture & Fishery;2018;751,8;1291,9
+Agriculture & Fishery;2019;739,4;1270,7
+Agriculture & Fishery;2020;729,5;1253,7
+Agriculture & Fishery;2021;717,5;1233,0
+Agriculture & Fishery;2022;707,8;1216,4
+Agriculture & Fishery;2023;696,8;1197,6
+Agriculture & Fishery;2024;687,1;1180,8
+Agriculture & Fishery;2025;677,2;1163,8
+Craft & Trades;2015;188,2;321,0
+Craft & Trades;2016;189,4;323,1
+Craft & Trades;2017;190,4;324,7
+Craft & Trades;2018;191,6;326,8
+Craft & Trades;2019;192,9;328,9
+Craft & Trades;2020;193,5;329,9
+Craft & Trades;2021;194,4;331,5
+Craft & Trades;2022;195,6;333,6
+Craft & Trades;2023;196,8;335,6
+Craft & Trades;2024;198,1;337,7
+Craft & Trades;2025;199,3;339,9
+Machine Operators;2015;204,6;323,9
+Machine Operators;2016;206,3;326,6
+Machine Operators;2017;208,6;330,3
+Machine Operators;2018;210,5;333,2
+Machine Operators;2019;212,5;336,4
+Machine Operators;2020;214,9;340,3
+Machine Operators;2021;217,3;344,0
+Machine Operators;2022;219,5;347,6
+Machine Operators;2023;221,8;351,2
+Machine Operators;2024;223,6;354,1
+Machine Operators;2025;225,8;357,5
+Elementary / Manual;2015;592,4;720,9
+Elementary / Manual;2016;596,4;725,7
+Elementary / Manual;2017;600,5;730,7
+Elementary / Manual;2018;603,7;734,5
+Elementary / Manual;2019;606,9;738,5
+Elementary / Manual;2020;609,2;741,2
+Elementary / Manual;2021;611,5;744,0
+Elementary / Manual;2022;614,3;747,5
+Elementary / Manual;2023;616,5;750,2
+Elementary / Manual;2024;620,0;754,4
+Elementary / Manual;2025;624,2;759,6

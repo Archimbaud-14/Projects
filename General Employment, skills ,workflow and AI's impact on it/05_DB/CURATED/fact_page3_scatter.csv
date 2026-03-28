@@ -1,0 +1,36 @@
+taxonomy_label;Skill;AvgDemand_OECD;AvgImportance_ONET
+Human Skills;Reading Comprehension;1,0;3,48
+Human Skills;Active Listening;1,0;3,6
+Human Skills;Writing;1,0;3,19
+Human Skills;Speaking;1,0;3,54
+AI & Data;Mathematics;-1,0;2,56
+Human Skills;Science;-1,0;1,95
+Human Skills;Critical Thinking;1,0;3,52
+Human Skills;Active Learning;1,0;3,12
+Human Skills;Learning Strategies;1,0;2,79
+Human Skills;Monitoring;1,0;3,31
+Human Skills;Social Perceptiveness;1,0;3,17
+Human Skills;Coordination;1,0;3,13
+Business Digital Skills;Persuasion;0,6;2,75
+Business Digital Skills;Negotiation;0,6;2,61
+Human Skills;Instructing;1,0;2,84
+Human Skills;Service Orientation;0,6;2,95
+Human Skills;Complex Problem Solving;1,0;3,21
+Human Skills;Operations Analysis;-0,6;2,02
+Software & Automation;Technology Design;-0,6;1,72
+Human Skills;Equipment Selection;-0,2;1,71
+Human Skills;Installation;-0,2;1,24
+Software & Automation;Programming;-0,6;1,61
+Human Skills;Operations Monitoring;-0,2;2,56
+Human Skills;Operation and Control;-0,2;2,19
+Human Skills;Equipment Maintenance;-0,2;1,71
+Human Skills;Troubleshooting;-0,6;2,04
+Human Skills;Repairing;-0,2;1,68
+Human Skills;Quality Control Analysis;0,2;2,41
+Human Skills;Judgment and Decision Making;1,0;3,26
+Software & Automation;Systems Analysis;-0,6;2,71
+Software & Automation;Systems Evaluation;-0,6;2,65
+Human Skills;Time Management;1,0;3,1
+Business Digital Skills;Management of Financial Resources;0,6;1,88
+Business Digital Skills;Management of Material Resources;0,6;1,97
+Business Digital Skills;Management of Personnel Resources;0,6;2,6

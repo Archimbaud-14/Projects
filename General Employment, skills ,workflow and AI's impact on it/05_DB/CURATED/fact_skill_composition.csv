@@ -1,0 +1,46 @@
+isco_label;taxonomy_category;taxonomy_label;AvgSkillImportance
+Management;A;AI & Data;2,94
+Management;B;Software & Automation;2,57
+Management;D;Cybersecurity & Risk;2,19
+Management;E;Business Digital Skills;3,15
+Management;F;Human Skills;2,52
+Specialized Professionals;A;AI & Data;2,87
+Specialized Professionals;B;Software & Automation;2,48
+Specialized Professionals;D;Cybersecurity & Risk;2,14
+Specialized Professionals;E;Business Digital Skills;2,54
+Specialized Professionals;F;Human Skills;2,5
+Tech & Associate;A;AI & Data;2,67
+Tech & Associate;B;Software & Automation;2,24
+Tech & Associate;D;Cybersecurity & Risk;2,41
+Tech & Associate;E;Business Digital Skills;2,44
+Tech & Associate;F;Human Skills;2,58
+Clerical & Admin;A;AI & Data;2,56
+Clerical & Admin;B;Software & Automation;1,82
+Clerical & Admin;D;Cybersecurity & Risk;2,18
+Clerical & Admin;E;Business Digital Skills;2,14
+Clerical & Admin;F;Human Skills;2,24
+Service & Sales;A;AI & Data;2,17
+Service & Sales;B;Software & Automation;1,85
+Service & Sales;D;Cybersecurity & Risk;2,34
+Service & Sales;E;Business Digital Skills;2,33
+Service & Sales;F;Human Skills;2,45
+Agriculture & Fishery;A;AI & Data;2,35
+Agriculture & Fishery;B;Software & Automation;1,99
+Agriculture & Fishery;D;Cybersecurity & Risk;2,51
+Agriculture & Fishery;E;Business Digital Skills;2,43
+Agriculture & Fishery;F;Human Skills;2,72
+Craft & Trades;A;AI & Data;2,33
+Craft & Trades;B;Software & Automation;1,95
+Craft & Trades;D;Cybersecurity & Risk;2,63
+Craft & Trades;E;Business Digital Skills;2,15
+Craft & Trades;F;Human Skills;2,67
+Machine Operators;A;AI & Data;2,22
+Machine Operators;B;Software & Automation;1,8
+Machine Operators;D;Cybersecurity & Risk;2,81
+Machine Operators;E;Business Digital Skills;2,0
+Machine Operators;F;Human Skills;2,66
+Elementary / Manual;A;AI & Data;1,99
+Elementary / Manual;B;Software & Automation;1,65
+Elementary / Manual;D;Cybersecurity & Risk;2,41
+Elementary / Manual;E;Business Digital Skills;1,94
+Elementary / Manual;F;Human Skills;2,5

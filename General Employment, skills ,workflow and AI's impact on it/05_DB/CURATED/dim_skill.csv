@@ -1,0 +1,123 @@
+﻿skill_code,skill_name,skill_type,taxonomy_category,taxonomy_label,source
+2.A.1.a,Reading Comprehension,skill,F,Human Skills,ONET_Skills
+2.A.1.b,Active Listening,skill,F,Human Skills,ONET_Skills
+2.A.1.c,Writing,skill,F,Human Skills,ONET_Skills
+2.A.1.d,Speaking,skill,F,Human Skills,ONET_Skills
+2.A.1.e,Mathematics,skill,A,AI & Data,ONET_Skills
+2.A.1.f,Science,skill,F,Human Skills,ONET_Skills
+2.A.2.a,Critical Thinking,skill,F,Human Skills,ONET_Skills
+2.A.2.b,Active Learning,skill,F,Human Skills,ONET_Skills
+2.A.2.c,Learning Strategies,skill,F,Human Skills,ONET_Skills
+2.A.2.d,Monitoring,skill,F,Human Skills,ONET_Skills
+2.B.1.a,Social Perceptiveness,skill,F,Human Skills,ONET_Skills
+2.B.1.b,Coordination,skill,F,Human Skills,ONET_Skills
+2.B.1.c,Persuasion,skill,E,Business Digital Skills,ONET_Skills
+2.B.1.d,Negotiation,skill,E,Business Digital Skills,ONET_Skills
+2.B.1.e,Instructing,skill,F,Human Skills,ONET_Skills
+2.B.1.f,Service Orientation,skill,F,Human Skills,ONET_Skills
+2.B.2.i,Complex Problem Solving,skill,F,Human Skills,ONET_Skills
+2.B.3.a,Operations Analysis,skill,F,Human Skills,ONET_Skills
+2.B.3.b,Technology Design,skill,B,Software & Automation,ONET_Skills
+2.B.3.c,Equipment Selection,skill,F,Human Skills,ONET_Skills
+2.B.3.d,Installation,skill,F,Human Skills,ONET_Skills
+2.B.3.e,Programming,skill,B,Software & Automation,ONET_Skills
+2.B.3.g,Operations Monitoring,skill,F,Human Skills,ONET_Skills
+2.B.3.h,Operation and Control,skill,F,Human Skills,ONET_Skills
+2.B.3.j,Equipment Maintenance,skill,F,Human Skills,ONET_Skills
+2.B.3.k,Troubleshooting,skill,F,Human Skills,ONET_Skills
+2.B.3.l,Repairing,skill,F,Human Skills,ONET_Skills
+2.B.3.m,Quality Control Analysis,skill,F,Human Skills,ONET_Skills
+2.B.4.e,Judgment and Decision Making,skill,F,Human Skills,ONET_Skills
+2.B.4.g,Systems Analysis,skill,B,Software & Automation,ONET_Skills
+2.B.4.h,Systems Evaluation,skill,B,Software & Automation,ONET_Skills
+2.B.5.a,Time Management,skill,F,Human Skills,ONET_Skills
+2.B.5.b,Management of Financial Resources,skill,E,Business Digital Skills,ONET_Skills
+2.B.5.c,Management of Material Resources,skill,E,Business Digital Skills,ONET_Skills
+2.B.5.d,Management of Personnel Resources,skill,E,Business Digital Skills,ONET_Skills
+1.A.1.a.1,Oral Comprehension,ability,F,Human Skills,ONET_Abilities
+1.A.1.a.2,Written Comprehension,ability,F,Human Skills,ONET_Abilities
+1.A.1.a.3,Oral Expression,ability,F,Human Skills,ONET_Abilities
+1.A.1.a.4,Written Expression,ability,F,Human Skills,ONET_Abilities
+1.A.1.b.1,Fluency of Ideas,ability,F,Human Skills,ONET_Abilities
+1.A.1.b.2,Originality,ability,F,Human Skills,ONET_Abilities
+1.A.1.b.3,Problem Sensitivity,ability,F,Human Skills,ONET_Abilities
+1.A.1.b.4,Deductive Reasoning,ability,F,Human Skills,ONET_Abilities
+1.A.1.b.5,Inductive Reasoning,ability,F,Human Skills,ONET_Abilities
+1.A.1.b.6,Information Ordering,ability,F,Human Skills,ONET_Abilities
+1.A.1.b.7,Category Flexibility,ability,F,Human Skills,ONET_Abilities
+1.A.1.c.1,Mathematical Reasoning,ability,A,AI & Data,ONET_Abilities
+1.A.1.c.2,Number Facility,ability,A,AI & Data,ONET_Abilities
+1.A.1.d.1,Memorization,ability,F,Human Skills,ONET_Abilities
+1.A.1.e.1,Speed of Closure,ability,F,Human Skills,ONET_Abilities
+1.A.1.e.2,Flexibility of Closure,ability,F,Human Skills,ONET_Abilities
+1.A.1.e.3,Perceptual Speed,ability,F,Human Skills,ONET_Abilities
+1.A.1.f.1,Spatial Orientation,ability,F,Human Skills,ONET_Abilities
+1.A.1.f.2,Visualization,ability,F,Human Skills,ONET_Abilities
+1.A.1.g.1,Selective Attention,ability,F,Human Skills,ONET_Abilities
+1.A.1.g.2,Time Sharing,ability,F,Human Skills,ONET_Abilities
+1.A.2.a.1,Arm-Hand Steadiness,ability,F,Human Skills,ONET_Abilities
+1.A.2.a.2,Manual Dexterity,ability,F,Human Skills,ONET_Abilities
+1.A.2.a.3,Finger Dexterity,ability,F,Human Skills,ONET_Abilities
+1.A.2.b.1,Control Precision,ability,F,Human Skills,ONET_Abilities
+1.A.2.b.2,Multilimb Coordination,ability,F,Human Skills,ONET_Abilities
+1.A.2.b.3,Response Orientation,ability,F,Human Skills,ONET_Abilities
+1.A.2.b.4,Rate Control,ability,F,Human Skills,ONET_Abilities
+1.A.2.c.1,Reaction Time,ability,F,Human Skills,ONET_Abilities
+1.A.2.c.2,Wrist-Finger Speed,ability,F,Human Skills,ONET_Abilities
+1.A.2.c.3,Speed of Limb Movement,ability,F,Human Skills,ONET_Abilities
+1.A.3.a.1,Static Strength,ability,F,Human Skills,ONET_Abilities
+1.A.3.a.2,Explosive Strength,ability,F,Human Skills,ONET_Abilities
+1.A.3.a.3,Dynamic Strength,ability,F,Human Skills,ONET_Abilities
+1.A.3.a.4,Trunk Strength,ability,F,Human Skills,ONET_Abilities
+1.A.3.b.1,Stamina,ability,F,Human Skills,ONET_Abilities
+1.A.3.c.1,Extent Flexibility,ability,F,Human Skills,ONET_Abilities
+1.A.3.c.2,Dynamic Flexibility,ability,F,Human Skills,ONET_Abilities
+1.A.3.c.3,Gross Body Coordination,ability,F,Human Skills,ONET_Abilities
+1.A.3.c.4,Gross Body Equilibrium,ability,F,Human Skills,ONET_Abilities
+1.A.4.a.1,Near Vision,ability,F,Human Skills,ONET_Abilities
+1.A.4.a.2,Far Vision,ability,F,Human Skills,ONET_Abilities
+1.A.4.a.3,Visual Color Discrimination,ability,F,Human Skills,ONET_Abilities
+1.A.4.a.4,Night Vision,ability,F,Human Skills,ONET_Abilities
+1.A.4.a.5,Peripheral Vision,ability,F,Human Skills,ONET_Abilities
+1.A.4.a.6,Depth Perception,ability,F,Human Skills,ONET_Abilities
+1.A.4.a.7,Glare Sensitivity,ability,F,Human Skills,ONET_Abilities
+1.A.4.b.1,Hearing Sensitivity,ability,F,Human Skills,ONET_Abilities
+1.A.4.b.2,Auditory Attention,ability,D,Cybersecurity & Risk,ONET_Abilities
+1.A.4.b.3,Sound Localization,ability,F,Human Skills,ONET_Abilities
+1.A.4.b.4,Speech Recognition,ability,F,Human Skills,ONET_Abilities
+1.A.4.b.5,Speech Clarity,ability,F,Human Skills,ONET_Abilities
+OECD_READING_COMPREHENSION,Reading Comprehension,cognitive,F,Human Skills,OECD_Skills_for_Jobs
+OECD_ACTIVE_LISTENING,Active Listening,cognitive,F,Human Skills,OECD_Skills_for_Jobs
+OECD_WRITING,Writing,cognitive,F,Human Skills,OECD_Skills_for_Jobs
+OECD_SPEAKING,Speaking,cognitive,F,Human Skills,OECD_Skills_for_Jobs
+OECD_MATHEMATICS,Mathematics,cognitive,A,AI & Data,OECD_Skills_for_Jobs
+OECD_SCIENCE,Science,cognitive,A,AI & Data,OECD_Skills_for_Jobs
+OECD_CRITICAL_THINKING,Critical Thinking,cognitive,F,Human Skills,OECD_Skills_for_Jobs
+OECD_ACTIVE_LEARNING,Active Learning,cognitive,F,Human Skills,OECD_Skills_for_Jobs
+OECD_LEARNING_STRATEGIES,Learning Strategies,cognitive,F,Human Skills,OECD_Skills_for_Jobs
+OECD_MONITORING,Monitoring,cognitive,F,Human Skills,OECD_Skills_for_Jobs
+OECD_SOCIAL_PERCEPTIVENESS,Social Perceptiveness,social,F,Human Skills,OECD_Skills_for_Jobs
+OECD_COORDINATION,Coordination,social,F,Human Skills,OECD_Skills_for_Jobs
+OECD_PERSUASION,Persuasion,social,E,Business Digital Skills,OECD_Skills_for_Jobs
+OECD_NEGOTIATION,Negotiation,social,E,Business Digital Skills,OECD_Skills_for_Jobs
+OECD_INSTRUCTING,Instructing,social,F,Human Skills,OECD_Skills_for_Jobs
+OECD_SERVICE_ORIENTATION,Service Orientation,social,E,Business Digital Skills,OECD_Skills_for_Jobs
+OECD_COMPLEX_PROBLEM_SOLVING,Complex Problem Solving,technical,F,Human Skills,OECD_Skills_for_Jobs
+OECD_OPERATIONS_ANALYSIS,Operations Analysis,technical,B,Software & Automation,OECD_Skills_for_Jobs
+OECD_TECHNOLOGY_DESIGN,Technology Design,technical,B,Software & Automation,OECD_Skills_for_Jobs
+OECD_EQUIPMENT_SELECTION,Equipment Selection,technical,C,Cloud & Platforms,OECD_Skills_for_Jobs
+OECD_INSTALLATION,Installation,technical,C,Cloud & Platforms,OECD_Skills_for_Jobs
+OECD_PROGRAMMING,Programming,technical,B,Software & Automation,OECD_Skills_for_Jobs
+OECD_OPERATIONS_MONITORING,Operations Monitoring,technical,C,Cloud & Platforms,OECD_Skills_for_Jobs
+OECD_OPERATION_AND_CONTROL,Operation and Control,technical,C,Cloud & Platforms,OECD_Skills_for_Jobs
+OECD_EQUIPMENT_MAINTENANCE,Equipment Maintenance,technical,C,Cloud & Platforms,OECD_Skills_for_Jobs
+OECD_TROUBLESHOOTING,Troubleshooting,technical,B,Software & Automation,OECD_Skills_for_Jobs
+OECD_REPAIRING,Repairing,technical,C,Cloud & Platforms,OECD_Skills_for_Jobs
+OECD_QUALITY_CONTROL_ANALYSIS,Quality Control Analysis,technical,D,Cybersecurity & Risk,OECD_Skills_for_Jobs
+OECD_TIME_MANAGEMENT,Time Management,management,F,Human Skills,OECD_Skills_for_Jobs
+OECD_MANAGEMENT_OF_FINANCIAL_RESOUR,Management of Financial Resources,management,E,Business Digital Skills,OECD_Skills_for_Jobs
+OECD_MANAGEMENT_OF_MATERIAL_RESOURC,Management of Material Resources,management,E,Business Digital Skills,OECD_Skills_for_Jobs
+OECD_MANAGEMENT_OF_PERSONNEL_RESOUR,Management of Personnel Resources,management,E,Business Digital Skills,OECD_Skills_for_Jobs
+OECD_JUDGMENT_AND_DECISION_MAKING,Judgment and Decision Making,systems,F,Human Skills,OECD_Skills_for_Jobs
+OECD_SYSTEMS_ANALYSIS,Systems Analysis,systems,B,Software & Automation,OECD_Skills_for_Jobs
+OECD_SYSTEMS_EVALUATION,Systems Evaluation,systems,B,Software & Automation,OECD_Skills_for_Jobs

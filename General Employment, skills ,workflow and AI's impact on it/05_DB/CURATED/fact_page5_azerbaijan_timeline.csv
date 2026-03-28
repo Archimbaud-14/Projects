@@ -1,0 +1,565 @@
+ref_area;isco_code;isco_label;sex;year_key;employment_thousands;isco_label_original
+Azerbaijan;0;Armed Forces;Female;2010;1,0;Occupation (ISCO-08): 0. Armed forces occupations
+Azerbaijan;0;Armed Forces;Female;2011;0,0;Occupation (ISCO-08): 0. Armed forces occupations
+Azerbaijan;0;Armed Forces;Female;2012;0,0;Occupation (ISCO-08): 0. Armed forces occupations
+Azerbaijan;0;Armed Forces;Female;2013;0,0;Occupation (ISCO-08): 0. Armed forces occupations
+Azerbaijan;0;Armed Forces;Female;2014;0,0;Occupation (ISCO-08): 0. Armed forces occupations
+Azerbaijan;0;Armed Forces;Male;2010;5,56;Occupation (ISCO-08): 0. Armed forces occupations
+Azerbaijan;0;Armed Forces;Male;2011;4,38;Occupation (ISCO-08): 0. Armed forces occupations
+Azerbaijan;0;Armed Forces;Male;2012;8,89;Occupation (ISCO-08): 0. Armed forces occupations
+Azerbaijan;0;Armed Forces;Male;2013;9,04;Occupation (ISCO-08): 0. Armed forces occupations
+Azerbaijan;0;Armed Forces;Male;2014;6,9;Occupation (ISCO-08): 0. Armed forces occupations
+Azerbaijan;0;Armed Forces;Total;2010;6,57;Occupation (ISCO-08): 0. Armed forces occupations
+Azerbaijan;0;Armed Forces;Total;2011;4,38;Occupation (ISCO-08): 0. Armed forces occupations
+Azerbaijan;0;Armed Forces;Total;2012;8,89;Occupation (ISCO-08): 0. Armed forces occupations
+Azerbaijan;0;Armed Forces;Total;2013;9,04;Occupation (ISCO-08): 0. Armed forces occupations
+Azerbaijan;0;Armed Forces;Total;2014;6,9;Occupation (ISCO-08): 0. Armed forces occupations
+Azerbaijan;08;Unclassified;Female;2010;0,0;Occupation (ISCO-08): X. Not elsewhere classified
+Azerbaijan;08;Unclassified;Male;2010;0,0;Occupation (ISCO-08): X. Not elsewhere classified
+Azerbaijan;08;Unclassified;Total;2010;0,0;Occupation (ISCO-08): X. Not elsewhere classified
+Azerbaijan;1;Management;Female;2010;14,31;Occupation (ISCO-08): 1. Managers
+Azerbaijan;1;Management;Female;2011;20,09;Occupation (ISCO-08): 1. Managers
+Azerbaijan;1;Management;Female;2012;18,24;Occupation (ISCO-08): 1. Managers
+Azerbaijan;1;Management;Female;2013;19,39;Occupation (ISCO-08): 1. Managers
+Azerbaijan;1;Management;Female;2014;19,87;Occupation (ISCO-08): 1. Managers
+Azerbaijan;1;Management;Male;2010;41,76;Occupation (ISCO-08): 1. Managers
+Azerbaijan;1;Management;Male;2011;41,16;Occupation (ISCO-08): 1. Managers
+Azerbaijan;1;Management;Male;2012;35,1;Occupation (ISCO-08): 1. Managers
+Azerbaijan;1;Management;Male;2013;39,39;Occupation (ISCO-08): 1. Managers
+Azerbaijan;1;Management;Male;2014;37,66;Occupation (ISCO-08): 1. Managers
+Azerbaijan;1;Management;Total;2010;56,08;Occupation (ISCO-08): 1. Managers
+Azerbaijan;1;Management;Total;2011;61,25;Occupation (ISCO-08): 1. Managers
+Azerbaijan;1;Management;Total;2012;53,34;Occupation (ISCO-08): 1. Managers
+Azerbaijan;1;Management;Total;2013;58,78;Occupation (ISCO-08): 1. Managers
+Azerbaijan;1;Management;Total;2014;57,54;Occupation (ISCO-08): 1. Managers
+Azerbaijan;2;Specialized Professionals;Female;2010;327,92;Occupation (ISCO-08): 2. Professionals
+Azerbaijan;2;Specialized Professionals;Female;2011;343,86;Occupation (ISCO-08): 2. Professionals
+Azerbaijan;2;Specialized Professionals;Female;2012;337,84;Occupation (ISCO-08): 2. Professionals
+Azerbaijan;2;Specialized Professionals;Female;2013;347,96;Occupation (ISCO-08): 2. Professionals
+Azerbaijan;2;Specialized Professionals;Female;2014;348,47;Occupation (ISCO-08): 2. Professionals
+Azerbaijan;2;Specialized Professionals;Male;2010;198,14;Occupation (ISCO-08): 2. Professionals
+Azerbaijan;2;Specialized Professionals;Male;2011;216,17;Occupation (ISCO-08): 2. Professionals
+Azerbaijan;2;Specialized Professionals;Male;2012;217,82;Occupation (ISCO-08): 2. Professionals
+Azerbaijan;2;Specialized Professionals;Male;2013;226,23;Occupation (ISCO-08): 2. Professionals
+Azerbaijan;2;Specialized Professionals;Male;2014;237,48;Occupation (ISCO-08): 2. Professionals
+Azerbaijan;2;Specialized Professionals;Total;2010;526,06;Occupation (ISCO-08): 2. Professionals
+Azerbaijan;2;Specialized Professionals;Total;2011;560,04;Occupation (ISCO-08): 2. Professionals
+Azerbaijan;2;Specialized Professionals;Total;2012;555,66;Occupation (ISCO-08): 2. Professionals
+Azerbaijan;2;Specialized Professionals;Total;2013;574,19;Occupation (ISCO-08): 2. Professionals
+Azerbaijan;2;Specialized Professionals;Total;2014;585,95;Occupation (ISCO-08): 2. Professionals
+Azerbaijan;3;Tech & Associate;Female;2010;281,52;Occupation (ISCO-08): 3. Technicians and associate professionals
+Azerbaijan;3;Tech & Associate;Female;2011;247,4;Occupation (ISCO-08): 3. Technicians and associate professionals
+Azerbaijan;3;Tech & Associate;Female;2012;236,89;Occupation (ISCO-08): 3. Technicians and associate professionals
+Azerbaijan;3;Tech & Associate;Female;2013;247,21;Occupation (ISCO-08): 3. Technicians and associate professionals
+Azerbaijan;3;Tech & Associate;Female;2014;251,54;Occupation (ISCO-08): 3. Technicians and associate professionals
+Azerbaijan;3;Tech & Associate;Male;2010;184,85;Occupation (ISCO-08): 3. Technicians and associate professionals
+Azerbaijan;3;Tech & Associate;Male;2011;172,63;Occupation (ISCO-08): 3. Technicians and associate professionals
+Azerbaijan;3;Tech & Associate;Male;2012;176,53;Occupation (ISCO-08): 3. Technicians and associate professionals
+Azerbaijan;3;Tech & Associate;Male;2013;177,78;Occupation (ISCO-08): 3. Technicians and associate professionals
+Azerbaijan;3;Tech & Associate;Male;2014;183,43;Occupation (ISCO-08): 3. Technicians and associate professionals
+Azerbaijan;3;Tech & Associate;Total;2010;466,38;Occupation (ISCO-08): 3. Technicians and associate professionals
+Azerbaijan;3;Tech & Associate;Total;2011;420,03;Occupation (ISCO-08): 3. Technicians and associate professionals
+Azerbaijan;3;Tech & Associate;Total;2012;413,41;Occupation (ISCO-08): 3. Technicians and associate professionals
+Azerbaijan;3;Tech & Associate;Total;2013;424,99;Occupation (ISCO-08): 3. Technicians and associate professionals
+Azerbaijan;3;Tech & Associate;Total;2014;434,97;Occupation (ISCO-08): 3. Technicians and associate professionals
+Azerbaijan;4;Clerical & Admin;Female;2010;155,59;Occupation (ISCO-08): 4. Clerical support workers
+Azerbaijan;4;Clerical & Admin;Female;2011;189,06;Occupation (ISCO-08): 4. Clerical support workers
+Azerbaijan;4;Clerical & Admin;Female;2012;165,76;Occupation (ISCO-08): 4. Clerical support workers
+Azerbaijan;4;Clerical & Admin;Female;2013;181,18;Occupation (ISCO-08): 4. Clerical support workers
+Azerbaijan;4;Clerical & Admin;Female;2014;182,12;Occupation (ISCO-08): 4. Clerical support workers
+Azerbaijan;4;Clerical & Admin;Male;2010;43,76;Occupation (ISCO-08): 4. Clerical support workers
+Azerbaijan;4;Clerical & Admin;Male;2011;64,71;Occupation (ISCO-08): 4. Clerical support workers
+Azerbaijan;4;Clerical & Admin;Male;2012;52,06;Occupation (ISCO-08): 4. Clerical support workers
+Azerbaijan;4;Clerical & Admin;Male;2013;44,88;Occupation (ISCO-08): 4. Clerical support workers
+Azerbaijan;4;Clerical & Admin;Male;2014;43,88;Occupation (ISCO-08): 4. Clerical support workers
+Azerbaijan;4;Clerical & Admin;Total;2010;199,35;Occupation (ISCO-08): 4. Clerical support workers
+Azerbaijan;4;Clerical & Admin;Total;2011;253,77;Occupation (ISCO-08): 4. Clerical support workers
+Azerbaijan;4;Clerical & Admin;Total;2012;217,82;Occupation (ISCO-08): 4. Clerical support workers
+Azerbaijan;4;Clerical & Admin;Total;2013;226,06;Occupation (ISCO-08): 4. Clerical support workers
+Azerbaijan;4;Clerical & Admin;Total;2014;226,0;Occupation (ISCO-08): 4. Clerical support workers
+Azerbaijan;5;Service & Sales;Female;2010;321,93;Occupation (ISCO-08): 5. Service and sales workers
+Azerbaijan;5;Service & Sales;Female;2011;253,14;Occupation (ISCO-08): 5. Service and sales workers
+Azerbaijan;5;Service & Sales;Female;2012;287,23;Occupation (ISCO-08): 5. Service and sales workers
+Azerbaijan;5;Service & Sales;Female;2013;275,69;Occupation (ISCO-08): 5. Service and sales workers
+Azerbaijan;5;Service & Sales;Female;2014;292,59;Occupation (ISCO-08): 5. Service and sales workers
+Azerbaijan;5;Service & Sales;Male;2010;287,13;Occupation (ISCO-08): 5. Service and sales workers
+Azerbaijan;5;Service & Sales;Male;2011;241,27;Occupation (ISCO-08): 5. Service and sales workers
+Azerbaijan;5;Service & Sales;Male;2012;250,65;Occupation (ISCO-08): 5. Service and sales workers
+Azerbaijan;5;Service & Sales;Male;2013;280,42;Occupation (ISCO-08): 5. Service and sales workers
+Azerbaijan;5;Service & Sales;Male;2014;270,34;Occupation (ISCO-08): 5. Service and sales workers
+Azerbaijan;5;Service & Sales;Total;2010;609,06;Occupation (ISCO-08): 5. Service and sales workers
+Azerbaijan;5;Service & Sales;Total;2011;494,41;Occupation (ISCO-08): 5. Service and sales workers
+Azerbaijan;5;Service & Sales;Total;2012;537,88;Occupation (ISCO-08): 5. Service and sales workers
+Azerbaijan;5;Service & Sales;Total;2013;556,11;Occupation (ISCO-08): 5. Service and sales workers
+Azerbaijan;5;Service & Sales;Total;2014;562,93;Occupation (ISCO-08): 5. Service and sales workers
+Azerbaijan;6;Agriculture & Fishery;Female;2010;673,11;Occupation (ISCO-08): 6. Skilled agricultural, forestry and fishery workers
+Azerbaijan;6;Agriculture & Fishery;Female;2011;633,29;Occupation (ISCO-08): 6. Skilled agricultural, forestry and fishery workers
+Azerbaijan;6;Agriculture & Fishery;Female;2012;617,31;Occupation (ISCO-08): 6. Skilled agricultural, forestry and fishery workers
+Azerbaijan;6;Agriculture & Fishery;Female;2013;638,36;Occupation (ISCO-08): 6. Skilled agricultural, forestry and fishery workers
+Azerbaijan;6;Agriculture & Fishery;Female;2014;639,97;Occupation (ISCO-08): 6. Skilled agricultural, forestry and fishery workers
+Azerbaijan;6;Agriculture & Fishery;Male;2010;682,54;Occupation (ISCO-08): 6. Skilled agricultural, forestry and fishery workers
+Azerbaijan;6;Agriculture & Fishery;Male;2011;661,79;Occupation (ISCO-08): 6. Skilled agricultural, forestry and fishery workers
+Azerbaijan;6;Agriculture & Fishery;Male;2012;707,39;Occupation (ISCO-08): 6. Skilled agricultural, forestry and fishery workers
+Azerbaijan;6;Agriculture & Fishery;Male;2013;708,95;Occupation (ISCO-08): 6. Skilled agricultural, forestry and fishery workers
+Azerbaijan;6;Agriculture & Fishery;Male;2014;729,86;Occupation (ISCO-08): 6. Skilled agricultural, forestry and fishery workers
+Azerbaijan;6;Agriculture & Fishery;Total;2010;1355,66;Occupation (ISCO-08): 6. Skilled agricultural, forestry and fishery workers
+Azerbaijan;6;Agriculture & Fishery;Total;2011;1295,08;Occupation (ISCO-08): 6. Skilled agricultural, forestry and fishery workers
+Azerbaijan;6;Agriculture & Fishery;Total;2012;1324,7;Occupation (ISCO-08): 6. Skilled agricultural, forestry and fishery workers
+Azerbaijan;6;Agriculture & Fishery;Total;2013;1347,32;Occupation (ISCO-08): 6. Skilled agricultural, forestry and fishery workers
+Azerbaijan;6;Agriculture & Fishery;Total;2014;1369,82;Occupation (ISCO-08): 6. Skilled agricultural, forestry and fishery workers
+Azerbaijan;7;Craft & Trades;Female;2010;59,02;Occupation (ISCO-08): 7. Craft and related trades workers
+Azerbaijan;7;Craft & Trades;Female;2011;68,35;Occupation (ISCO-08): 7. Craft and related trades workers
+Azerbaijan;7;Craft & Trades;Female;2012;62,26;Occupation (ISCO-08): 7. Craft and related trades workers
+Azerbaijan;7;Craft & Trades;Female;2013;66,69;Occupation (ISCO-08): 7. Craft and related trades workers
+Azerbaijan;7;Craft & Trades;Female;2014;68,14;Occupation (ISCO-08): 7. Craft and related trades workers
+Azerbaijan;7;Craft & Trades;Male;2010;242,36;Occupation (ISCO-08): 7. Craft and related trades workers
+Azerbaijan;7;Craft & Trades;Male;2011;251,04;Occupation (ISCO-08): 7. Craft and related trades workers
+Azerbaijan;7;Craft & Trades;Male;2012;244,46;Occupation (ISCO-08): 7. Craft and related trades workers
+Azerbaijan;7;Craft & Trades;Male;2013;240,75;Occupation (ISCO-08): 7. Craft and related trades workers
+Azerbaijan;7;Craft & Trades;Male;2014;251,76;Occupation (ISCO-08): 7. Craft and related trades workers
+Azerbaijan;7;Craft & Trades;Total;2010;301,38;Occupation (ISCO-08): 7. Craft and related trades workers
+Azerbaijan;7;Craft & Trades;Total;2011;319,4;Occupation (ISCO-08): 7. Craft and related trades workers
+Azerbaijan;7;Craft & Trades;Total;2012;306,73;Occupation (ISCO-08): 7. Craft and related trades workers
+Azerbaijan;7;Craft & Trades;Total;2013;307,44;Occupation (ISCO-08): 7. Craft and related trades workers
+Azerbaijan;7;Craft & Trades;Total;2014;319,9;Occupation (ISCO-08): 7. Craft and related trades workers
+Azerbaijan;8;Machine Operators;Female;2010;21,48;Occupation (ISCO-08): 8. Plant and machine operators, and assemblers
+Azerbaijan;8;Machine Operators;Female;2011;24,33;Occupation (ISCO-08): 8. Plant and machine operators, and assemblers
+Azerbaijan;8;Machine Operators;Female;2012;25,96;Occupation (ISCO-08): 8. Plant and machine operators, and assemblers
+Azerbaijan;8;Machine Operators;Female;2013;25,66;Occupation (ISCO-08): 8. Plant and machine operators, and assemblers
+Azerbaijan;8;Machine Operators;Female;2014;26,31;Occupation (ISCO-08): 8. Plant and machine operators, and assemblers
+Azerbaijan;8;Machine Operators;Male;2010;280,45;Occupation (ISCO-08): 8. Plant and machine operators, and assemblers
+Azerbaijan;8;Machine Operators;Male;2011;268,81;Occupation (ISCO-08): 8. Plant and machine operators, and assemblers
+Azerbaijan;8;Machine Operators;Male;2012;298,55;Occupation (ISCO-08): 8. Plant and machine operators, and assemblers
+Azerbaijan;8;Machine Operators;Male;2013;290,82;Occupation (ISCO-08): 8. Plant and machine operators, and assemblers
+Azerbaijan;8;Machine Operators;Male;2014;294,05;Occupation (ISCO-08): 8. Plant and machine operators, and assemblers
+Azerbaijan;8;Machine Operators;Total;2010;301,92;Occupation (ISCO-08): 8. Plant and machine operators, and assemblers
+Azerbaijan;8;Machine Operators;Total;2011;293,14;Occupation (ISCO-08): 8. Plant and machine operators, and assemblers
+Azerbaijan;8;Machine Operators;Total;2012;324,51;Occupation (ISCO-08): 8. Plant and machine operators, and assemblers
+Azerbaijan;8;Machine Operators;Total;2013;316,48;Occupation (ISCO-08): 8. Plant and machine operators, and assemblers
+Azerbaijan;8;Machine Operators;Total;2014;320,36;Occupation (ISCO-08): 8. Plant and machine operators, and assemblers
+Azerbaijan;9;Elementary / Manual;Female;2010;245,82;Occupation (ISCO-08): 9. Elementary occupations
+Azerbaijan;9;Elementary / Manual;Female;2011;344,38;Occupation (ISCO-08): 9. Elementary occupations
+Azerbaijan;9;Elementary / Manual;Female;2012;403,58;Occupation (ISCO-08): 9. Elementary occupations
+Azerbaijan;9;Elementary / Manual;Female;2013;381,56;Occupation (ISCO-08): 9. Elementary occupations
+Azerbaijan;9;Elementary / Manual;Female;2014;397,78;Occupation (ISCO-08): 9. Elementary occupations
+Azerbaijan;9;Elementary / Manual;Male;2010;260,84;Occupation (ISCO-08): 9. Elementary occupations
+Azerbaijan;9;Elementary / Manual;Male;2011;329,41;Occupation (ISCO-08): 9. Elementary occupations
+Azerbaijan;9;Elementary / Manual;Male;2012;298,78;Occupation (ISCO-08): 9. Elementary occupations
+Azerbaijan;9;Elementary / Manual;Male;2013;319,23;Occupation (ISCO-08): 9. Elementary occupations
+Azerbaijan;9;Elementary / Manual;Male;2014;320,73;Occupation (ISCO-08): 9. Elementary occupations
+Azerbaijan;9;Elementary / Manual;Total;2010;506,66;Occupation (ISCO-08): 9. Elementary occupations
+Azerbaijan;9;Elementary / Manual;Total;2011;673,79;Occupation (ISCO-08): 9. Elementary occupations
+Azerbaijan;9;Elementary / Manual;Total;2012;702,36;Occupation (ISCO-08): 9. Elementary occupations
+Azerbaijan;9;Elementary / Manual;Total;2013;700,79;Occupation (ISCO-08): 9. Elementary occupations
+Azerbaijan;9;Elementary / Manual;Total;2014;718,51;Occupation (ISCO-08): 9. Elementary occupations
+Azerbaijan;TOTAL;Total Workforce;Female;2010;2101,7;Occupation (ISCO-08): Total
+Azerbaijan;TOTAL;Total Workforce;Female;2011;2125,12;Occupation (ISCO-08): Total
+Azerbaijan;TOTAL;Total Workforce;Female;2012;2153,48;Occupation (ISCO-08): Total
+Azerbaijan;TOTAL;Total Workforce;Female;2013;2183,7;Occupation (ISCO-08): Total
+Azerbaijan;TOTAL;Total Workforce;Female;2014;2226,8;Occupation (ISCO-08): Total
+Azerbaijan;TOTAL;Total Workforce;Male;2010;2227,4;Occupation (ISCO-08): Total
+Azerbaijan;TOTAL;Total Workforce;Male;2011;2250,15;Occupation (ISCO-08): Total
+Azerbaijan;TOTAL;Total Workforce;Male;2012;2291,83;Occupation (ISCO-08): Total
+Azerbaijan;TOTAL;Total Workforce;Male;2013;2337,5;Occupation (ISCO-08): Total
+Azerbaijan;TOTAL;Total Workforce;Male;2014;2376,1;Occupation (ISCO-08): Total
+Azerbaijan;TOTAL;Total Workforce;Total;2010;4329,1;Occupation (ISCO-08): Total
+Azerbaijan;TOTAL;Total Workforce;Total;2011;4375,28;Occupation (ISCO-08): Total
+Azerbaijan;TOTAL;Total Workforce;Total;2012;4445,31;Occupation (ISCO-08): Total
+Azerbaijan;TOTAL;Total Workforce;Total;2013;4521,2;Occupation (ISCO-08): Total
+Azerbaijan;TOTAL;Total Workforce;Total;2014;4602,9;Occupation (ISCO-08): Total
+Azerbaijan;0;Armed Forces;Female;2015;0,0;Occupation (ISCO-08): 0. Armed forces occupations
+Azerbaijan;0;Armed Forces;Female;2016;0,0;Occupation (ISCO-08): 0. Armed forces occupations
+Azerbaijan;0;Armed Forces;Female;2017;0,0;Occupation (ISCO-08): 0. Armed forces occupations
+Azerbaijan;0;Armed Forces;Female;2018;0,0;Occupation (ISCO-08): 0. Armed forces occupations
+Azerbaijan;0;Armed Forces;Female;2019;0,0;Occupation (ISCO-08): 0. Armed forces occupations
+Azerbaijan;0;Armed Forces;Female;2020;0,0;Occupation (ISCO-08): 0. Armed forces occupations
+Azerbaijan;0;Armed Forces;Female;2021;0,0;Occupation (ISCO-08): 0. Armed forces occupations
+Azerbaijan;0;Armed Forces;Female;2022;0,0;Occupation (ISCO-08): 0. Armed forces occupations
+Azerbaijan;0;Armed Forces;Female;2023;0,0;Occupation (ISCO-08): 0. Armed forces occupations
+Azerbaijan;0;Armed Forces;Female;2024;0,0;Occupation (ISCO-08): 0. Armed forces occupations
+Azerbaijan;0;Armed Forces;Female;2025;0,0;Occupation (ISCO-08): 0. Armed forces occupations
+Azerbaijan;0;Armed Forces;Male;2015;6,99;Occupation (ISCO-08): 0. Armed forces occupations
+Azerbaijan;0;Armed Forces;Male;2016;7,07;Occupation (ISCO-08): 0. Armed forces occupations
+Azerbaijan;0;Armed Forces;Male;2017;7,13;Occupation (ISCO-08): 0. Armed forces occupations
+Azerbaijan;0;Armed Forces;Male;2018;7,21;Occupation (ISCO-08): 0. Armed forces occupations
+Azerbaijan;0;Armed Forces;Male;2019;7,28;Occupation (ISCO-08): 0. Armed forces occupations
+Azerbaijan;0;Armed Forces;Male;2020;7,36;Occupation (ISCO-08): 0. Armed forces occupations
+Azerbaijan;0;Armed Forces;Male;2021;7,43;Occupation (ISCO-08): 0. Armed forces occupations
+Azerbaijan;0;Armed Forces;Male;2022;7,52;Occupation (ISCO-08): 0. Armed forces occupations
+Azerbaijan;0;Armed Forces;Male;2023;7,59;Occupation (ISCO-08): 0. Armed forces occupations
+Azerbaijan;0;Armed Forces;Male;2024;7,66;Occupation (ISCO-08): 0. Armed forces occupations
+Azerbaijan;0;Armed Forces;Male;2025;7,75;Occupation (ISCO-08): 0. Armed forces occupations
+Azerbaijan;0;Armed Forces;Total;2015;6,98;Occupation (ISCO-08): 0. Armed forces occupations
+Azerbaijan;0;Armed Forces;Total;2016;7,05;Occupation (ISCO-08): 0. Armed forces occupations
+Azerbaijan;0;Armed Forces;Total;2017;7,12;Occupation (ISCO-08): 0. Armed forces occupations
+Azerbaijan;0;Armed Forces;Total;2018;7,19;Occupation (ISCO-08): 0. Armed forces occupations
+Azerbaijan;0;Armed Forces;Total;2019;7,27;Occupation (ISCO-08): 0. Armed forces occupations
+Azerbaijan;0;Armed Forces;Total;2020;7,35;Occupation (ISCO-08): 0. Armed forces occupations
+Azerbaijan;0;Armed Forces;Total;2021;7,44;Occupation (ISCO-08): 0. Armed forces occupations
+Azerbaijan;0;Armed Forces;Total;2022;7,5;Occupation (ISCO-08): 0. Armed forces occupations
+Azerbaijan;0;Armed Forces;Total;2023;7,58;Occupation (ISCO-08): 0. Armed forces occupations
+Azerbaijan;0;Armed Forces;Total;2024;7,67;Occupation (ISCO-08): 0. Armed forces occupations
+Azerbaijan;0;Armed Forces;Total;2025;7,75;Occupation (ISCO-08): 0. Armed forces occupations
+Azerbaijan;08;Unclassified;Female;2015;0,0;Occupation (ISCO-08): X. Not elsewhere classified
+Azerbaijan;08;Unclassified;Female;2016;0,0;Occupation (ISCO-08): X. Not elsewhere classified
+Azerbaijan;08;Unclassified;Female;2017;0,0;Occupation (ISCO-08): X. Not elsewhere classified
+Azerbaijan;08;Unclassified;Female;2018;0,0;Occupation (ISCO-08): X. Not elsewhere classified
+Azerbaijan;08;Unclassified;Female;2019;0,0;Occupation (ISCO-08): X. Not elsewhere classified
+Azerbaijan;08;Unclassified;Female;2020;0,0;Occupation (ISCO-08): X. Not elsewhere classified
+Azerbaijan;08;Unclassified;Female;2021;0,0;Occupation (ISCO-08): X. Not elsewhere classified
+Azerbaijan;08;Unclassified;Female;2022;0,0;Occupation (ISCO-08): X. Not elsewhere classified
+Azerbaijan;08;Unclassified;Female;2023;0,0;Occupation (ISCO-08): X. Not elsewhere classified
+Azerbaijan;08;Unclassified;Female;2024;0,0;Occupation (ISCO-08): X. Not elsewhere classified
+Azerbaijan;08;Unclassified;Female;2025;0,0;Occupation (ISCO-08): X. Not elsewhere classified
+Azerbaijan;08;Unclassified;Male;2015;0,0;Occupation (ISCO-08): X. Not elsewhere classified
+Azerbaijan;08;Unclassified;Male;2016;0,0;Occupation (ISCO-08): X. Not elsewhere classified
+Azerbaijan;08;Unclassified;Male;2017;0,0;Occupation (ISCO-08): X. Not elsewhere classified
+Azerbaijan;08;Unclassified;Male;2018;0,0;Occupation (ISCO-08): X. Not elsewhere classified
+Azerbaijan;08;Unclassified;Male;2019;0,0;Occupation (ISCO-08): X. Not elsewhere classified
+Azerbaijan;08;Unclassified;Male;2020;0,0;Occupation (ISCO-08): X. Not elsewhere classified
+Azerbaijan;08;Unclassified;Male;2021;0,0;Occupation (ISCO-08): X. Not elsewhere classified
+Azerbaijan;08;Unclassified;Male;2022;0,0;Occupation (ISCO-08): X. Not elsewhere classified
+Azerbaijan;08;Unclassified;Male;2023;0,0;Occupation (ISCO-08): X. Not elsewhere classified
+Azerbaijan;08;Unclassified;Male;2024;0,0;Occupation (ISCO-08): X. Not elsewhere classified
+Azerbaijan;08;Unclassified;Male;2025;0,0;Occupation (ISCO-08): X. Not elsewhere classified
+Azerbaijan;08;Unclassified;Total;2015;0,0;Occupation (ISCO-08): X. Not elsewhere classified
+Azerbaijan;08;Unclassified;Total;2016;0,0;Occupation (ISCO-08): X. Not elsewhere classified
+Azerbaijan;08;Unclassified;Total;2017;0,0;Occupation (ISCO-08): X. Not elsewhere classified
+Azerbaijan;08;Unclassified;Total;2018;0,0;Occupation (ISCO-08): X. Not elsewhere classified
+Azerbaijan;08;Unclassified;Total;2019;0,0;Occupation (ISCO-08): X. Not elsewhere classified
+Azerbaijan;08;Unclassified;Total;2020;0,0;Occupation (ISCO-08): X. Not elsewhere classified
+Azerbaijan;08;Unclassified;Total;2021;0,0;Occupation (ISCO-08): X. Not elsewhere classified
+Azerbaijan;08;Unclassified;Total;2022;0,0;Occupation (ISCO-08): X. Not elsewhere classified
+Azerbaijan;08;Unclassified;Total;2023;0,0;Occupation (ISCO-08): X. Not elsewhere classified
+Azerbaijan;08;Unclassified;Total;2024;0,0;Occupation (ISCO-08): X. Not elsewhere classified
+Azerbaijan;08;Unclassified;Total;2025;0,0;Occupation (ISCO-08): X. Not elsewhere classified
+Azerbaijan;1;Management;Female;2015;20,53;Occupation (ISCO-08): 1. Managers
+Azerbaijan;1;Management;Female;2016;21,23;Occupation (ISCO-08): 1. Managers
+Azerbaijan;1;Management;Female;2017;21,95;Occupation (ISCO-08): 1. Managers
+Azerbaijan;1;Management;Female;2018;22,71;Occupation (ISCO-08): 1. Managers
+Azerbaijan;1;Management;Female;2019;23,55;Occupation (ISCO-08): 1. Managers
+Azerbaijan;1;Management;Female;2020;24,35;Occupation (ISCO-08): 1. Managers
+Azerbaijan;1;Management;Female;2021;25,17;Occupation (ISCO-08): 1. Managers
+Azerbaijan;1;Management;Female;2022;26,04;Occupation (ISCO-08): 1. Managers
+Azerbaijan;1;Management;Female;2023;26,94;Occupation (ISCO-08): 1. Managers
+Azerbaijan;1;Management;Female;2024;27,88;Occupation (ISCO-08): 1. Managers
+Azerbaijan;1;Management;Female;2025;28,86;Occupation (ISCO-08): 1. Managers
+Azerbaijan;1;Management;Male;2015;39,04;Occupation (ISCO-08): 1. Managers
+Azerbaijan;1;Management;Male;2016;40,34;Occupation (ISCO-08): 1. Managers
+Azerbaijan;1;Management;Male;2017;41,76;Occupation (ISCO-08): 1. Managers
+Azerbaijan;1;Management;Male;2018;43,29;Occupation (ISCO-08): 1. Managers
+Azerbaijan;1;Management;Male;2019;44,87;Occupation (ISCO-08): 1. Managers
+Azerbaijan;1;Management;Male;2020;46,38;Occupation (ISCO-08): 1. Managers
+Azerbaijan;1;Management;Male;2021;47,95;Occupation (ISCO-08): 1. Managers
+Azerbaijan;1;Management;Male;2022;49,58;Occupation (ISCO-08): 1. Managers
+Azerbaijan;1;Management;Male;2023;51,32;Occupation (ISCO-08): 1. Managers
+Azerbaijan;1;Management;Male;2024;53,06;Occupation (ISCO-08): 1. Managers
+Azerbaijan;1;Management;Male;2025;55,0;Occupation (ISCO-08): 1. Managers
+Azerbaijan;1;Management;Total;2015;59,53;Occupation (ISCO-08): 1. Managers
+Azerbaijan;1;Management;Total;2016;61,7;Occupation (ISCO-08): 1. Managers
+Azerbaijan;1;Management;Total;2017;63,93;Occupation (ISCO-08): 1. Managers
+Azerbaijan;1;Management;Total;2018;66,07;Occupation (ISCO-08): 1. Managers
+Azerbaijan;1;Management;Total;2019;68,37;Occupation (ISCO-08): 1. Managers
+Azerbaijan;1;Management;Total;2020;70,67;Occupation (ISCO-08): 1. Managers
+Azerbaijan;1;Management;Total;2021;73,26;Occupation (ISCO-08): 1. Managers
+Azerbaijan;1;Management;Total;2022;75,85;Occupation (ISCO-08): 1. Managers
+Azerbaijan;1;Management;Total;2023;78,53;Occupation (ISCO-08): 1. Managers
+Azerbaijan;1;Management;Total;2024;81,16;Occupation (ISCO-08): 1. Managers
+Azerbaijan;1;Management;Total;2025;84,14;Occupation (ISCO-08): 1. Managers
+Azerbaijan;2;Specialized Professionals;Female;2015;362,33;Occupation (ISCO-08): 2. Professionals
+Azerbaijan;2;Specialized Professionals;Female;2016;377,48;Occupation (ISCO-08): 2. Professionals
+Azerbaijan;2;Specialized Professionals;Female;2017;391,83;Occupation (ISCO-08): 2. Professionals
+Azerbaijan;2;Specialized Professionals;Female;2018;407,8;Occupation (ISCO-08): 2. Professionals
+Azerbaijan;2;Specialized Professionals;Female;2019;423,96;Occupation (ISCO-08): 2. Professionals
+Azerbaijan;2;Specialized Professionals;Female;2020;441,07;Occupation (ISCO-08): 2. Professionals
+Azerbaijan;2;Specialized Professionals;Female;2021;458,65;Occupation (ISCO-08): 2. Professionals
+Azerbaijan;2;Specialized Professionals;Female;2022;477,47;Occupation (ISCO-08): 2. Professionals
+Azerbaijan;2;Specialized Professionals;Female;2023;496,41;Occupation (ISCO-08): 2. Professionals
+Azerbaijan;2;Specialized Professionals;Female;2024;515,73;Occupation (ISCO-08): 2. Professionals
+Azerbaijan;2;Specialized Professionals;Female;2025;535,87;Occupation (ISCO-08): 2. Professionals
+Azerbaijan;2;Specialized Professionals;Male;2015;246,64;Occupation (ISCO-08): 2. Professionals
+Azerbaijan;2;Specialized Professionals;Male;2016;256,86;Occupation (ISCO-08): 2. Professionals
+Azerbaijan;2;Specialized Professionals;Male;2017;266,99;Occupation (ISCO-08): 2. Professionals
+Azerbaijan;2;Specialized Professionals;Male;2018;277,3;Occupation (ISCO-08): 2. Professionals
+Azerbaijan;2;Specialized Professionals;Male;2019;288,63;Occupation (ISCO-08): 2. Professionals
+Azerbaijan;2;Specialized Professionals;Male;2020;300,54;Occupation (ISCO-08): 2. Professionals
+Azerbaijan;2;Specialized Professionals;Male;2021;312,03;Occupation (ISCO-08): 2. Professionals
+Azerbaijan;2;Specialized Professionals;Male;2022;324,47;Occupation (ISCO-08): 2. Professionals
+Azerbaijan;2;Specialized Professionals;Male;2023;337,95;Occupation (ISCO-08): 2. Professionals
+Azerbaijan;2;Specialized Professionals;Male;2024;351,53;Occupation (ISCO-08): 2. Professionals
+Azerbaijan;2;Specialized Professionals;Male;2025;365,49;Occupation (ISCO-08): 2. Professionals
+Azerbaijan;2;Specialized Professionals;Total;2015;608,95;Occupation (ISCO-08): 2. Professionals
+Azerbaijan;2;Specialized Professionals;Total;2016;633,03;Occupation (ISCO-08): 2. Professionals
+Azerbaijan;2;Specialized Professionals;Total;2017;658,46;Occupation (ISCO-08): 2. Professionals
+Azerbaijan;2;Specialized Professionals;Total;2018;683,55;Occupation (ISCO-08): 2. Professionals
+Azerbaijan;2;Specialized Professionals;Total;2019;710,45;Occupation (ISCO-08): 2. Professionals
+Azerbaijan;2;Specialized Professionals;Total;2020;740,2;Occupation (ISCO-08): 2. Professionals
+Azerbaijan;2;Specialized Professionals;Total;2021;768,92;Occupation (ISCO-08): 2. Professionals
+Azerbaijan;2;Specialized Professionals;Total;2022;800,65;Occupation (ISCO-08): 2. Professionals
+Azerbaijan;2;Specialized Professionals;Total;2023;832,29;Occupation (ISCO-08): 2. Professionals
+Azerbaijan;2;Specialized Professionals;Total;2024;865,6;Occupation (ISCO-08): 2. Professionals
+Azerbaijan;2;Specialized Professionals;Total;2025;900,53;Occupation (ISCO-08): 2. Professionals
+Azerbaijan;3;Tech & Associate;Female;2015;257,77;Occupation (ISCO-08): 3. Technicians and associate professionals
+Azerbaijan;3;Tech & Associate;Female;2016;264,22;Occupation (ISCO-08): 3. Technicians and associate professionals
+Azerbaijan;3;Tech & Associate;Female;2017;270,78;Occupation (ISCO-08): 3. Technicians and associate professionals
+Azerbaijan;3;Tech & Associate;Female;2018;277,03;Occupation (ISCO-08): 3. Technicians and associate professionals
+Azerbaijan;3;Tech & Associate;Female;2019;283,95;Occupation (ISCO-08): 3. Technicians and associate professionals
+Azerbaijan;3;Tech & Associate;Female;2020;291,33;Occupation (ISCO-08): 3. Technicians and associate professionals
+Azerbaijan;3;Tech & Associate;Female;2021;298,89;Occupation (ISCO-08): 3. Technicians and associate professionals
+Azerbaijan;3;Tech & Associate;Female;2022;306,01;Occupation (ISCO-08): 3. Technicians and associate professionals
+Azerbaijan;3;Tech & Associate;Female;2023;313,27;Occupation (ISCO-08): 3. Technicians and associate professionals
+Azerbaijan;3;Tech & Associate;Female;2024;320,95;Occupation (ISCO-08): 3. Technicians and associate professionals
+Azerbaijan;3;Tech & Associate;Female;2025;328,41;Occupation (ISCO-08): 3. Technicians and associate professionals
+Azerbaijan;3;Tech & Associate;Male;2015;188,04;Occupation (ISCO-08): 3. Technicians and associate professionals
+Azerbaijan;3;Tech & Associate;Male;2016;192,74;Occupation (ISCO-08): 3. Technicians and associate professionals
+Azerbaijan;3;Tech & Associate;Male;2017;197,84;Occupation (ISCO-08): 3. Technicians and associate professionals
+Azerbaijan;3;Tech & Associate;Male;2018;202,68;Occupation (ISCO-08): 3. Technicians and associate professionals
+Azerbaijan;3;Tech & Associate;Male;2019;207,57;Occupation (ISCO-08): 3. Technicians and associate professionals
+Azerbaijan;3;Tech & Associate;Male;2020;212,54;Occupation (ISCO-08): 3. Technicians and associate professionals
+Azerbaijan;3;Tech & Associate;Male;2021;217,62;Occupation (ISCO-08): 3. Technicians and associate professionals
+Azerbaijan;3;Tech & Associate;Male;2022;222,98;Occupation (ISCO-08): 3. Technicians and associate professionals
+Azerbaijan;3;Tech & Associate;Male;2023;228,95;Occupation (ISCO-08): 3. Technicians and associate professionals
+Azerbaijan;3;Tech & Associate;Male;2024;235,07;Occupation (ISCO-08): 3. Technicians and associate professionals
+Azerbaijan;3;Tech & Associate;Male;2025;240,5;Occupation (ISCO-08): 3. Technicians and associate professionals
+Azerbaijan;3;Tech & Associate;Total;2015;446,19;Occupation (ISCO-08): 3. Technicians and associate professionals
+Azerbaijan;3;Tech & Associate;Total;2016;457,12;Occupation (ISCO-08): 3. Technicians and associate professionals
+Azerbaijan;3;Tech & Associate;Total;2017;467,95;Occupation (ISCO-08): 3. Technicians and associate professionals
+Azerbaijan;3;Tech & Associate;Total;2018;480,21;Occupation (ISCO-08): 3. Technicians and associate professionals
+Azerbaijan;3;Tech & Associate;Total;2019;492,23;Occupation (ISCO-08): 3. Technicians and associate professionals
+Azerbaijan;3;Tech & Associate;Total;2020;503,56;Occupation (ISCO-08): 3. Technicians and associate professionals
+Azerbaijan;3;Tech & Associate;Total;2021;515,42;Occupation (ISCO-08): 3. Technicians and associate professionals
+Azerbaijan;3;Tech & Associate;Total;2022;529,06;Occupation (ISCO-08): 3. Technicians and associate professionals
+Azerbaijan;3;Tech & Associate;Total;2023;541,37;Occupation (ISCO-08): 3. Technicians and associate professionals
+Azerbaijan;3;Tech & Associate;Total;2024;554,09;Occupation (ISCO-08): 3. Technicians and associate professionals
+Azerbaijan;3;Tech & Associate;Total;2025;568,29;Occupation (ISCO-08): 3. Technicians and associate professionals
+Azerbaijan;4;Clerical & Admin;Female;2015;180,39;Occupation (ISCO-08): 4. Clerical support workers
+Azerbaijan;4;Clerical & Admin;Female;2016;178,27;Occupation (ISCO-08): 4. Clerical support workers
+Azerbaijan;4;Clerical & Admin;Female;2017;176,84;Occupation (ISCO-08): 4. Clerical support workers
+Azerbaijan;4;Clerical & Admin;Female;2018;175,13;Occupation (ISCO-08): 4. Clerical support workers
+Azerbaijan;4;Clerical & Admin;Female;2019;173,38;Occupation (ISCO-08): 4. Clerical support workers
+Azerbaijan;4;Clerical & Admin;Female;2020;171,69;Occupation (ISCO-08): 4. Clerical support workers
+Azerbaijan;4;Clerical & Admin;Female;2021;169,87;Occupation (ISCO-08): 4. Clerical support workers
+Azerbaijan;4;Clerical & Admin;Female;2022;168,04;Occupation (ISCO-08): 4. Clerical support workers
+Azerbaijan;4;Clerical & Admin;Female;2023;166,67;Occupation (ISCO-08): 4. Clerical support workers
+Azerbaijan;4;Clerical & Admin;Female;2024;165,01;Occupation (ISCO-08): 4. Clerical support workers
+Azerbaijan;4;Clerical & Admin;Female;2025;163,31;Occupation (ISCO-08): 4. Clerical support workers
+Azerbaijan;4;Clerical & Admin;Male;2015;43,44;Occupation (ISCO-08): 4. Clerical support workers
+Azerbaijan;4;Clerical & Admin;Male;2016;42,97;Occupation (ISCO-08): 4. Clerical support workers
+Azerbaijan;4;Clerical & Admin;Male;2017;42,57;Occupation (ISCO-08): 4. Clerical support workers
+Azerbaijan;4;Clerical & Admin;Male;2018;42,1;Occupation (ISCO-08): 4. Clerical support workers
+Azerbaijan;4;Clerical & Admin;Male;2019;41,72;Occupation (ISCO-08): 4. Clerical support workers
+Azerbaijan;4;Clerical & Admin;Male;2020;41,33;Occupation (ISCO-08): 4. Clerical support workers
+Azerbaijan;4;Clerical & Admin;Male;2021;40,86;Occupation (ISCO-08): 4. Clerical support workers
+Azerbaijan;4;Clerical & Admin;Male;2022;40,39;Occupation (ISCO-08): 4. Clerical support workers
+Azerbaijan;4;Clerical & Admin;Male;2023;39,92;Occupation (ISCO-08): 4. Clerical support workers
+Azerbaijan;4;Clerical & Admin;Male;2024;39,51;Occupation (ISCO-08): 4. Clerical support workers
+Azerbaijan;4;Clerical & Admin;Male;2025;39,17;Occupation (ISCO-08): 4. Clerical support workers
+Azerbaijan;4;Clerical & Admin;Total;2015;223,5;Occupation (ISCO-08): 4. Clerical support workers
+Azerbaijan;4;Clerical & Admin;Total;2016;221,13;Occupation (ISCO-08): 4. Clerical support workers
+Azerbaijan;4;Clerical & Admin;Total;2017;219,15;Occupation (ISCO-08): 4. Clerical support workers
+Azerbaijan;4;Clerical & Admin;Total;2018;216,79;Occupation (ISCO-08): 4. Clerical support workers
+Azerbaijan;4;Clerical & Admin;Total;2019;214,94;Occupation (ISCO-08): 4. Clerical support workers
+Azerbaijan;4;Clerical & Admin;Total;2020;212,38;Occupation (ISCO-08): 4. Clerical support workers
+Azerbaijan;4;Clerical & Admin;Total;2021;209,87;Occupation (ISCO-08): 4. Clerical support workers
+Azerbaijan;4;Clerical & Admin;Total;2022;207,99;Occupation (ISCO-08): 4. Clerical support workers
+Azerbaijan;4;Clerical & Admin;Total;2023;206,26;Occupation (ISCO-08): 4. Clerical support workers
+Azerbaijan;4;Clerical & Admin;Total;2024;204,41;Occupation (ISCO-08): 4. Clerical support workers
+Azerbaijan;4;Clerical & Admin;Total;2025;202,33;Occupation (ISCO-08): 4. Clerical support workers
+Azerbaijan;5;Service & Sales;Female;2015;301,62;Occupation (ISCO-08): 5. Service and sales workers
+Azerbaijan;5;Service & Sales;Female;2016;311,24;Occupation (ISCO-08): 5. Service and sales workers
+Azerbaijan;5;Service & Sales;Female;2017;320,5;Occupation (ISCO-08): 5. Service and sales workers
+Azerbaijan;5;Service & Sales;Female;2018;329,72;Occupation (ISCO-08): 5. Service and sales workers
+Azerbaijan;5;Service & Sales;Female;2019;340,13;Occupation (ISCO-08): 5. Service and sales workers
+Azerbaijan;5;Service & Sales;Female;2020;350,53;Occupation (ISCO-08): 5. Service and sales workers
+Azerbaijan;5;Service & Sales;Female;2021;360,87;Occupation (ISCO-08): 5. Service and sales workers
+Azerbaijan;5;Service & Sales;Female;2022;371,81;Occupation (ISCO-08): 5. Service and sales workers
+Azerbaijan;5;Service & Sales;Female;2023;383,7;Occupation (ISCO-08): 5. Service and sales workers
+Azerbaijan;5;Service & Sales;Female;2024;395,81;Occupation (ISCO-08): 5. Service and sales workers
+Azerbaijan;5;Service & Sales;Female;2025;407,62;Occupation (ISCO-08): 5. Service and sales workers
+Azerbaijan;5;Service & Sales;Male;2015;277,98;Occupation (ISCO-08): 5. Service and sales workers
+Azerbaijan;5;Service & Sales;Male;2016;285,99;Occupation (ISCO-08): 5. Service and sales workers
+Azerbaijan;5;Service & Sales;Male;2017;295,13;Occupation (ISCO-08): 5. Service and sales workers
+Azerbaijan;5;Service & Sales;Male;2018;304,29;Occupation (ISCO-08): 5. Service and sales workers
+Azerbaijan;5;Service & Sales;Male;2019;313,89;Occupation (ISCO-08): 5. Service and sales workers
+Azerbaijan;5;Service & Sales;Male;2020;323,25;Occupation (ISCO-08): 5. Service and sales workers
+Azerbaijan;5;Service & Sales;Male;2021;332,78;Occupation (ISCO-08): 5. Service and sales workers
+Azerbaijan;5;Service & Sales;Male;2022;343,1;Occupation (ISCO-08): 5. Service and sales workers
+Azerbaijan;5;Service & Sales;Male;2023;353,93;Occupation (ISCO-08): 5. Service and sales workers
+Azerbaijan;5;Service & Sales;Male;2024;364,18;Occupation (ISCO-08): 5. Service and sales workers
+Azerbaijan;5;Service & Sales;Male;2025;374,98;Occupation (ISCO-08): 5. Service and sales workers
+Azerbaijan;5;Service & Sales;Total;2015;580,84;Occupation (ISCO-08): 5. Service and sales workers
+Azerbaijan;5;Service & Sales;Total;2016;597,99;Occupation (ISCO-08): 5. Service and sales workers
+Azerbaijan;5;Service & Sales;Total;2017;615,17;Occupation (ISCO-08): 5. Service and sales workers
+Azerbaijan;5;Service & Sales;Total;2018;633,43;Occupation (ISCO-08): 5. Service and sales workers
+Azerbaijan;5;Service & Sales;Total;2019;651,57;Occupation (ISCO-08): 5. Service and sales workers
+Azerbaijan;5;Service & Sales;Total;2020;671,22;Occupation (ISCO-08): 5. Service and sales workers
+Azerbaijan;5;Service & Sales;Total;2021;690,45;Occupation (ISCO-08): 5. Service and sales workers
+Azerbaijan;5;Service & Sales;Total;2022;711,35;Occupation (ISCO-08): 5. Service and sales workers
+Azerbaijan;5;Service & Sales;Total;2023;732,59;Occupation (ISCO-08): 5. Service and sales workers
+Azerbaijan;5;Service & Sales;Total;2024;755,17;Occupation (ISCO-08): 5. Service and sales workers
+Azerbaijan;5;Service & Sales;Total;2025;776,47;Occupation (ISCO-08): 5. Service and sales workers
+Azerbaijan;6;Agriculture & Fishery;Female;2015;629,27;Occupation (ISCO-08): 6. Skilled agricultural, forestry and fishery workers
+Azerbaijan;6;Agriculture & Fishery;Female;2016;619,11;Occupation (ISCO-08): 6. Skilled agricultural, forestry and fishery workers
+Azerbaijan;6;Agriculture & Fishery;Female;2017;609,69;Occupation (ISCO-08): 6. Skilled agricultural, forestry and fishery workers
+Azerbaijan;6;Agriculture & Fishery;Female;2018;601,0;Occupation (ISCO-08): 6. Skilled agricultural, forestry and fishery workers
+Azerbaijan;6;Agriculture & Fishery;Female;2019;591,95;Occupation (ISCO-08): 6. Skilled agricultural, forestry and fishery workers
+Azerbaijan;6;Agriculture & Fishery;Female;2020;583,17;Occupation (ISCO-08): 6. Skilled agricultural, forestry and fishery workers
+Azerbaijan;6;Agriculture & Fishery;Female;2021;574,09;Occupation (ISCO-08): 6. Skilled agricultural, forestry and fishery workers
+Azerbaijan;6;Agriculture & Fishery;Female;2022;564,87;Occupation (ISCO-08): 6. Skilled agricultural, forestry and fishery workers
+Azerbaijan;6;Agriculture & Fishery;Female;2023;556,75;Occupation (ISCO-08): 6. Skilled agricultural, forestry and fishery workers
+Azerbaijan;6;Agriculture & Fishery;Female;2024;548,2;Occupation (ISCO-08): 6. Skilled agricultural, forestry and fishery workers
+Azerbaijan;6;Agriculture & Fishery;Female;2025;540,58;Occupation (ISCO-08): 6. Skilled agricultural, forestry and fishery workers
+Azerbaijan;6;Agriculture & Fishery;Male;2015;717,97;Occupation (ISCO-08): 6. Skilled agricultural, forestry and fishery workers
+Azerbaijan;6;Agriculture & Fishery;Male;2016;707,74;Occupation (ISCO-08): 6. Skilled agricultural, forestry and fishery workers
+Azerbaijan;6;Agriculture & Fishery;Male;2017;697,4;Occupation (ISCO-08): 6. Skilled agricultural, forestry and fishery workers
+Azerbaijan;6;Agriculture & Fishery;Male;2018;686,13;Occupation (ISCO-08): 6. Skilled agricultural, forestry and fishery workers
+Azerbaijan;6;Agriculture & Fishery;Male;2019;675,74;Occupation (ISCO-08): 6. Skilled agricultural, forestry and fishery workers
+Azerbaijan;6;Agriculture & Fishery;Male;2020;664,73;Occupation (ISCO-08): 6. Skilled agricultural, forestry and fishery workers
+Azerbaijan;6;Agriculture & Fishery;Male;2021;655,49;Occupation (ISCO-08): 6. Skilled agricultural, forestry and fishery workers
+Azerbaijan;6;Agriculture & Fishery;Male;2022;645,24;Occupation (ISCO-08): 6. Skilled agricultural, forestry and fishery workers
+Azerbaijan;6;Agriculture & Fishery;Male;2023;635,91;Occupation (ISCO-08): 6. Skilled agricultural, forestry and fishery workers
+Azerbaijan;6;Agriculture & Fishery;Male;2024;626,63;Occupation (ISCO-08): 6. Skilled agricultural, forestry and fishery workers
+Azerbaijan;6;Agriculture & Fishery;Male;2025;616,92;Occupation (ISCO-08): 6. Skilled agricultural, forestry and fishery workers
+Azerbaijan;6;Agriculture & Fishery;Total;2015;1350,15;Occupation (ISCO-08): 6. Skilled agricultural, forestry and fishery workers
+Azerbaijan;6;Agriculture & Fishery;Total;2016;1332,23;Occupation (ISCO-08): 6. Skilled agricultural, forestry and fishery workers
+Azerbaijan;6;Agriculture & Fishery;Total;2017;1313,31;Occupation (ISCO-08): 6. Skilled agricultural, forestry and fishery workers
+Azerbaijan;6;Agriculture & Fishery;Total;2018;1291,94;Occupation (ISCO-08): 6. Skilled agricultural, forestry and fishery workers
+Azerbaijan;6;Agriculture & Fishery;Total;2019;1270,68;Occupation (ISCO-08): 6. Skilled agricultural, forestry and fishery workers
+Azerbaijan;6;Agriculture & Fishery;Total;2020;1253,73;Occupation (ISCO-08): 6. Skilled agricultural, forestry and fishery workers
+Azerbaijan;6;Agriculture & Fishery;Total;2021;1232,98;Occupation (ISCO-08): 6. Skilled agricultural, forestry and fishery workers
+Azerbaijan;6;Agriculture & Fishery;Total;2022;1216,39;Occupation (ISCO-08): 6. Skilled agricultural, forestry and fishery workers
+Azerbaijan;6;Agriculture & Fishery;Total;2023;1197,55;Occupation (ISCO-08): 6. Skilled agricultural, forestry and fishery workers
+Azerbaijan;6;Agriculture & Fishery;Total;2024;1180,81;Occupation (ISCO-08): 6. Skilled agricultural, forestry and fishery workers
+Azerbaijan;6;Agriculture & Fishery;Total;2025;1163,85;Occupation (ISCO-08): 6. Skilled agricultural, forestry and fishery workers
+Azerbaijan;7;Craft & Trades;Female;2015;68,56;Occupation (ISCO-08): 7. Craft and related trades workers
+Azerbaijan;7;Craft & Trades;Female;2016;68,8;Occupation (ISCO-08): 7. Craft and related trades workers
+Azerbaijan;7;Craft & Trades;Female;2017;69,02;Occupation (ISCO-08): 7. Craft and related trades workers
+Azerbaijan;7;Craft & Trades;Female;2018;69,35;Occupation (ISCO-08): 7. Craft and related trades workers
+Azerbaijan;7;Craft & Trades;Female;2019;69,61;Occupation (ISCO-08): 7. Craft and related trades workers
+Azerbaijan;7;Craft & Trades;Female;2020;69,91;Occupation (ISCO-08): 7. Craft and related trades workers
+Azerbaijan;7;Craft & Trades;Female;2021;70,21;Occupation (ISCO-08): 7. Craft and related trades workers
+Azerbaijan;7;Craft & Trades;Female;2022;70,52;Occupation (ISCO-08): 7. Craft and related trades workers
+Azerbaijan;7;Craft & Trades;Female;2023;70,83;Occupation (ISCO-08): 7. Craft and related trades workers
+Azerbaijan;7;Craft & Trades;Female;2024;71,12;Occupation (ISCO-08): 7. Craft and related trades workers
+Azerbaijan;7;Craft & Trades;Female;2025;71,5;Occupation (ISCO-08): 7. Craft and related trades workers
+Azerbaijan;7;Craft & Trades;Male;2015;253,32;Occupation (ISCO-08): 7. Craft and related trades workers
+Azerbaijan;7;Craft & Trades;Male;2016;254,9;Occupation (ISCO-08): 7. Craft and related trades workers
+Azerbaijan;7;Craft & Trades;Male;2017;256,36;Occupation (ISCO-08): 7. Craft and related trades workers
+Azerbaijan;7;Craft & Trades;Male;2018;257,81;Occupation (ISCO-08): 7. Craft and related trades workers
+Azerbaijan;7;Craft & Trades;Male;2019;259,56;Occupation (ISCO-08): 7. Craft and related trades workers
+Azerbaijan;7;Craft & Trades;Male;2020;261,2;Occupation (ISCO-08): 7. Craft and related trades workers
+Azerbaijan;7;Craft & Trades;Male;2021;262,83;Occupation (ISCO-08): 7. Craft and related trades workers
+Azerbaijan;7;Craft & Trades;Male;2022;263,83;Occupation (ISCO-08): 7. Craft and related trades workers
+Azerbaijan;7;Craft & Trades;Male;2023;265,25;Occupation (ISCO-08): 7. Craft and related trades workers
+Azerbaijan;7;Craft & Trades;Male;2024;266,07;Occupation (ISCO-08): 7. Craft and related trades workers
+Azerbaijan;7;Craft & Trades;Male;2025;267,54;Occupation (ISCO-08): 7. Craft and related trades workers
+Azerbaijan;7;Craft & Trades;Total;2015;320,98;Occupation (ISCO-08): 7. Craft and related trades workers
+Azerbaijan;7;Craft & Trades;Total;2016;323,07;Occupation (ISCO-08): 7. Craft and related trades workers
+Azerbaijan;7;Craft & Trades;Total;2017;324,68;Occupation (ISCO-08): 7. Craft and related trades workers
+Azerbaijan;7;Craft & Trades;Total;2018;326,78;Occupation (ISCO-08): 7. Craft and related trades workers
+Azerbaijan;7;Craft & Trades;Total;2019;328,88;Occupation (ISCO-08): 7. Craft and related trades workers
+Azerbaijan;7;Craft & Trades;Total;2020;329,92;Occupation (ISCO-08): 7. Craft and related trades workers
+Azerbaijan;7;Craft & Trades;Total;2021;331,5;Occupation (ISCO-08): 7. Craft and related trades workers
+Azerbaijan;7;Craft & Trades;Total;2022;333,57;Occupation (ISCO-08): 7. Craft and related trades workers
+Azerbaijan;7;Craft & Trades;Total;2023;335,64;Occupation (ISCO-08): 7. Craft and related trades workers
+Azerbaijan;7;Craft & Trades;Total;2024;337,74;Occupation (ISCO-08): 7. Craft and related trades workers
+Azerbaijan;7;Craft & Trades;Total;2025;339,86;Occupation (ISCO-08): 7. Craft and related trades workers
+Azerbaijan;8;Machine Operators;Female;2015;26,57;Occupation (ISCO-08): 8. Plant and machine operators, and assemblers
+Azerbaijan;8;Machine Operators;Female;2016;26,79;Occupation (ISCO-08): 8. Plant and machine operators, and assemblers
+Azerbaijan;8;Machine Operators;Female;2017;27,01;Occupation (ISCO-08): 8. Plant and machine operators, and assemblers
+Azerbaijan;8;Machine Operators;Female;2018;27,28;Occupation (ISCO-08): 8. Plant and machine operators, and assemblers
+Azerbaijan;8;Machine Operators;Female;2019;27,51;Occupation (ISCO-08): 8. Plant and machine operators, and assemblers
+Azerbaijan;8;Machine Operators;Female;2020;27,76;Occupation (ISCO-08): 8. Plant and machine operators, and assemblers
+Azerbaijan;8;Machine Operators;Female;2021;28,1;Occupation (ISCO-08): 8. Plant and machine operators, and assemblers
+Azerbaijan;8;Machine Operators;Female;2022;28,41;Occupation (ISCO-08): 8. Plant and machine operators, and assemblers
+Azerbaijan;8;Machine Operators;Female;2023;28,71;Occupation (ISCO-08): 8. Plant and machine operators, and assemblers
+Azerbaijan;8;Machine Operators;Female;2024;29,02;Occupation (ISCO-08): 8. Plant and machine operators, and assemblers
+Azerbaijan;8;Machine Operators;Female;2025;29,33;Occupation (ISCO-08): 8. Plant and machine operators, and assemblers
+Azerbaijan;8;Machine Operators;Male;2015;296,92;Occupation (ISCO-08): 8. Plant and machine operators, and assemblers
+Azerbaijan;8;Machine Operators;Male;2016;299,58;Occupation (ISCO-08): 8. Plant and machine operators, and assemblers
+Azerbaijan;8;Machine Operators;Male;2017;302,06;Occupation (ISCO-08): 8. Plant and machine operators, and assemblers
+Azerbaijan;8;Machine Operators;Male;2018;304,58;Occupation (ISCO-08): 8. Plant and machine operators, and assemblers
+Azerbaijan;8;Machine Operators;Male;2019;307,43;Occupation (ISCO-08): 8. Plant and machine operators, and assemblers
+Azerbaijan;8;Machine Operators;Male;2020;310,86;Occupation (ISCO-08): 8. Plant and machine operators, and assemblers
+Azerbaijan;8;Machine Operators;Male;2021;314,0;Occupation (ISCO-08): 8. Plant and machine operators, and assemblers
+Azerbaijan;8;Machine Operators;Male;2022;317,44;Occupation (ISCO-08): 8. Plant and machine operators, and assemblers
+Azerbaijan;8;Machine Operators;Male;2023;320,05;Occupation (ISCO-08): 8. Plant and machine operators, and assemblers
+Azerbaijan;8;Machine Operators;Male;2024;322,66;Occupation (ISCO-08): 8. Plant and machine operators, and assemblers
+Azerbaijan;8;Machine Operators;Male;2025;325,32;Occupation (ISCO-08): 8. Plant and machine operators, and assemblers
+Azerbaijan;8;Machine Operators;Total;2015;323,9;Occupation (ISCO-08): 8. Plant and machine operators, and assemblers
+Azerbaijan;8;Machine Operators;Total;2016;326,62;Occupation (ISCO-08): 8. Plant and machine operators, and assemblers
+Azerbaijan;8;Machine Operators;Total;2017;330,32;Occupation (ISCO-08): 8. Plant and machine operators, and assemblers
+Azerbaijan;8;Machine Operators;Total;2018;333,22;Occupation (ISCO-08): 8. Plant and machine operators, and assemblers
+Azerbaijan;8;Machine Operators;Total;2019;336,41;Occupation (ISCO-08): 8. Plant and machine operators, and assemblers
+Azerbaijan;8;Machine Operators;Total;2020;340,27;Occupation (ISCO-08): 8. Plant and machine operators, and assemblers
+Azerbaijan;8;Machine Operators;Total;2021;343,99;Occupation (ISCO-08): 8. Plant and machine operators, and assemblers
+Azerbaijan;8;Machine Operators;Total;2022;347,55;Occupation (ISCO-08): 8. Plant and machine operators, and assemblers
+Azerbaijan;8;Machine Operators;Total;2023;351,18;Occupation (ISCO-08): 8. Plant and machine operators, and assemblers
+Azerbaijan;8;Machine Operators;Total;2024;354,07;Occupation (ISCO-08): 8. Plant and machine operators, and assemblers
+Azerbaijan;8;Machine Operators;Total;2025;357,48;Occupation (ISCO-08): 8. Plant and machine operators, and assemblers
+Azerbaijan;9;Elementary / Manual;Female;2015;400,36;Occupation (ISCO-08): 9. Elementary occupations
+Azerbaijan;9;Elementary / Manual;Female;2016;401,87;Occupation (ISCO-08): 9. Elementary occupations
+Azerbaijan;9;Elementary / Manual;Female;2017;403,89;Occupation (ISCO-08): 9. Elementary occupations
+Azerbaijan;9;Elementary / Manual;Female;2018;406,01;Occupation (ISCO-08): 9. Elementary occupations
+Azerbaijan;9;Elementary / Manual;Female;2019;408,29;Occupation (ISCO-08): 9. Elementary occupations
+Azerbaijan;9;Elementary / Manual;Female;2020;410,01;Occupation (ISCO-08): 9. Elementary occupations
+Azerbaijan;9;Elementary / Manual;Female;2021;411,66;Occupation (ISCO-08): 9. Elementary occupations
+Azerbaijan;9;Elementary / Manual;Female;2022;413,91;Occupation (ISCO-08): 9. Elementary occupations
+Azerbaijan;9;Elementary / Manual;Female;2023;416,19;Occupation (ISCO-08): 9. Elementary occupations
+Azerbaijan;9;Elementary / Manual;Female;2024;418,6;Occupation (ISCO-08): 9. Elementary occupations
+Azerbaijan;9;Elementary / Manual;Female;2025;420,24;Occupation (ISCO-08): 9. Elementary occupations
+Azerbaijan;9;Elementary / Manual;Male;2015;322,26;Occupation (ISCO-08): 9. Elementary occupations
+Azerbaijan;9;Elementary / Manual;Male;2016;323,29;Occupation (ISCO-08): 9. Elementary occupations
+Azerbaijan;9;Elementary / Manual;Male;2017;325,25;Occupation (ISCO-08): 9. Elementary occupations
+Azerbaijan;9;Elementary / Manual;Male;2018;327,41;Occupation (ISCO-08): 9. Elementary occupations
+Azerbaijan;9;Elementary / Manual;Male;2019;328,6;Occupation (ISCO-08): 9. Elementary occupations
+Azerbaijan;9;Elementary / Manual;Male;2020;330,1;Occupation (ISCO-08): 9. Elementary occupations
+Azerbaijan;9;Elementary / Manual;Male;2021;331,34;Occupation (ISCO-08): 9. Elementary occupations
+Azerbaijan;9;Elementary / Manual;Male;2022;333,1;Occupation (ISCO-08): 9. Elementary occupations
+Azerbaijan;9;Elementary / Manual;Male;2023;335,08;Occupation (ISCO-08): 9. Elementary occupations
+Azerbaijan;9;Elementary / Manual;Male;2024;336,9;Occupation (ISCO-08): 9. Elementary occupations
+Azerbaijan;9;Elementary / Manual;Male;2025;338,61;Occupation (ISCO-08): 9. Elementary occupations
+Azerbaijan;9;Elementary / Manual;Total;2015;720,87;Occupation (ISCO-08): 9. Elementary occupations
+Azerbaijan;9;Elementary / Manual;Total;2016;725,68;Occupation (ISCO-08): 9. Elementary occupations
+Azerbaijan;9;Elementary / Manual;Total;2017;730,69;Occupation (ISCO-08): 9. Elementary occupations
+Azerbaijan;9;Elementary / Manual;Total;2018;734,52;Occupation (ISCO-08): 9. Elementary occupations
+Azerbaijan;9;Elementary / Manual;Total;2019;738,49;Occupation (ISCO-08): 9. Elementary occupations
+Azerbaijan;9;Elementary / Manual;Total;2020;741,21;Occupation (ISCO-08): 9. Elementary occupations
+Azerbaijan;9;Elementary / Manual;Total;2021;744,01;Occupation (ISCO-08): 9. Elementary occupations
+Azerbaijan;9;Elementary / Manual;Total;2022;747,47;Occupation (ISCO-08): 9. Elementary occupations
+Azerbaijan;9;Elementary / Manual;Total;2023;750,19;Occupation (ISCO-08): 9. Elementary occupations
+Azerbaijan;9;Elementary / Manual;Total;2024;754,43;Occupation (ISCO-08): 9. Elementary occupations
+Azerbaijan;9;Elementary / Manual;Total;2025;759,57;Occupation (ISCO-08): 9. Elementary occupations
+Azerbaijan;TOTAL;Total Workforce;Female;2015;2268,27;Occupation (ISCO-08): Total
+Azerbaijan;TOTAL;Total Workforce;Female;2016;2312,36;Occupation (ISCO-08): Total
+Azerbaijan;TOTAL;Total Workforce;Female;2017;2356,29;Occupation (ISCO-08): Total
+Azerbaijan;TOTAL;Total Workforce;Female;2018;2397,93;Occupation (ISCO-08): Total
+Azerbaijan;TOTAL;Total Workforce;Female;2019;2436,94;Occupation (ISCO-08): Total
+Azerbaijan;TOTAL;Total Workforce;Female;2020;2483,83;Occupation (ISCO-08): Total
+Azerbaijan;TOTAL;Total Workforce;Female;2021;2532,69;Occupation (ISCO-08): Total
+Azerbaijan;TOTAL;Total Workforce;Female;2022;2578,48;Occupation (ISCO-08): Total
+Azerbaijan;TOTAL;Total Workforce;Female;2023;2629,55;Occupation (ISCO-08): Total
+Azerbaijan;TOTAL;Total Workforce;Female;2024;2674,84;Occupation (ISCO-08): Total
+Azerbaijan;TOTAL;Total Workforce;Female;2025;2720,2;Occupation (ISCO-08): Total
+Azerbaijan;TOTAL;Total Workforce;Male;2015;2415,96;Occupation (ISCO-08): Total
+Azerbaijan;TOTAL;Total Workforce;Male;2016;2462,42;Occupation (ISCO-08): Total
+Azerbaijan;TOTAL;Total Workforce;Male;2017;2503,08;Occupation (ISCO-08): Total
+Azerbaijan;TOTAL;Total Workforce;Male;2018;2545,6;Occupation (ISCO-08): Total
+Azerbaijan;TOTAL;Total Workforce;Male;2019;2594,52;Occupation (ISCO-08): Total
+Azerbaijan;TOTAL;Total Workforce;Male;2020;2636,78;Occupation (ISCO-08): Total
+Azerbaijan;TOTAL;Total Workforce;Male;2021;2688,53;Occupation (ISCO-08): Total
+Azerbaijan;TOTAL;Total Workforce;Male;2022;2739,06;Occupation (ISCO-08): Total
+Azerbaijan;TOTAL;Total Workforce;Male;2023;2791,73;Occupation (ISCO-08): Total
+Azerbaijan;TOTAL;Total Workforce;Male;2024;2840,81;Occupation (ISCO-08): Total
+Azerbaijan;TOTAL;Total Workforce;Male;2025;2895,17;Occupation (ISCO-08): Total
+Azerbaijan;TOTAL;Total Workforce;Total;2015;4688,15;Occupation (ISCO-08): Total
+Azerbaijan;TOTAL;Total Workforce;Total;2016;4773,74;Occupation (ISCO-08): Total
+Azerbaijan;TOTAL;Total Workforce;Total;2017;4865,84;Occupation (ISCO-08): Total
+Azerbaijan;TOTAL;Total Workforce;Total;2018;4959,68;Occupation (ISCO-08): Total
+Azerbaijan;TOTAL;Total Workforce;Total;2019;5050,52;Occupation (ISCO-08): Total
+Azerbaijan;TOTAL;Total Workforce;Total;2020;5133,86;Occupation (ISCO-08): Total
+Azerbaijan;TOTAL;Total Workforce;Total;2021;5235,46;Occupation (ISCO-08): Total
+Azerbaijan;TOTAL;Total Workforce;Total;2022;5329,26;Occupation (ISCO-08): Total
+Azerbaijan;TOTAL;Total Workforce;Total;2023;5414,72;Occupation (ISCO-08): Total
+Azerbaijan;TOTAL;Total Workforce;Total;2024;5504,55;Occupation (ISCO-08): Total
+Azerbaijan;TOTAL;Total Workforce;Total;2025;5607,21;Occupation (ISCO-08): Total

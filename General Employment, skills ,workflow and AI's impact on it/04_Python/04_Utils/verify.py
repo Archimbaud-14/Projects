@@ -1,0 +1,20 @@
+import pandas as pd
+
+df = pd.read_csv("economies_long.csv")
+print("LONG CSV:")
+print(f"  Shape: {df.shape}")
+print(f"  Columns: {list(df.columns)}")
+print(f"  Economies: {df['economy'].nunique()}")
+print(f"  Metrics: {df['metric_label'].nunique()}")
+print()
+
+dm = pd.read_csv("economies_matrix.csv")
+print("MATRIX CSV:")
+print(f"  Shape: {dm.shape}")
+print(f"  Columns (first 10): {list(dm.columns[:10])}")
+print()
+print("First 5 rows of long CSV:")
+print(df.head(5).to_string(index=False))
+print()
+print("Matrix dimensions:")
+print(f"  {dm.shape[0]} rows (metrics) x {dm.shape[1]} columns (metric_label + economies)")

@@ -1,0 +1,23 @@
+Domain;Workload_Tier;Job_Count
+Administrative & Clerical;Low (<30%);403
+Administrative & Clerical;Medium (30-70%);68
+Communication & PR;Low (<30%);405
+Communication & PR;Medium (30-70%);66
+Construction;Low (<30%);405
+Construction;Medium (30-70%);65
+Data & IT;Low (<30%);420
+Data & IT;Medium (30-70%);51
+Hospitality;Low (<30%);400
+Hospitality;Medium (30-70%);70
+Law Enforcement;Low (<30%);394
+Law Enforcement;Medium (30-70%);76
+Leadership & Strategy;Low (<30%);406
+Leadership & Strategy;Medium (30-70%);65
+Medical & Healthcare;Low (<30%);412
+Medical & Healthcare;Medium (30-70%);59
+Sales & Marketing;High (>70%);1
+Sales & Marketing;Low (<30%);401
+Sales & Marketing;Medium (30-70%);68
+Supply Chain & Logistics;High (>70%);1
+Supply Chain & Logistics;Low (<30%);402
+Supply Chain & Logistics;Medium (30-70%);68
